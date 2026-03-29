@@ -1,0 +1,29 @@
+{
+  "name": "backend-ecommerce",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "seed": "node api/src/db/seed.js",
+    "docs": "npx @redocly/cli build-docs ./src/docs/openapi.yaml -o ./src/public/api-docs.html",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand",
+    "test:watch": "node --experimental-vm-modules node_modules/jest/bin/jest.js --watch",
+    "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.11.3",
+    "tar": "^7.5.10"
+  },
+  "devDependencies": {
+    "jest": "^25.0.0",
+    "nodemon": "^3.0.3",
+    "supertest": "^6.3.4",
+    "vite": "^8.0.3"
+  }
+}
